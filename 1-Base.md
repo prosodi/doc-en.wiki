@@ -34,7 +34,7 @@ A doc must start with the doc name and its descriptive title, e.g. '/1 Base' for
 
 This doc primarily describes the documentation system itself in detail: natural language convention, the rationale behind some computational choices, collective decision making mechanism within the project, etc.
 
-### /1/2 Overview
+### [/1/2 Overview](https://github.com/prosodi/prosodi.github.io/wiki/-1-2-Overview)
 
 This provides an observation on the real-life system we would like to work on. Such system is generally dynamic, laden with temporal advancement. Contrary to whatever comes out of your favorite school of thought, revision on a regular basis is expected.
 
